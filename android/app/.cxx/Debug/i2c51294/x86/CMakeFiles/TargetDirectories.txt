@@ -1,0 +1,2 @@
+C:/Users/Imen/Desktop/magiccraft_wallet/android/app/.cxx/Debug/i2c51294/x86/CMakeFiles/edit_cache.dir
+C:/Users/Imen/Desktop/magiccraft_wallet/android/app/.cxx/Debug/i2c51294/x86/CMakeFiles/rebuild_cache.dir
